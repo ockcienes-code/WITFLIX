@@ -1,0 +1,769 @@
+/*BÜYÜK TABLET VE KÜÇÜK LAPTOP (1024px - 1200px)*/
+@media screen and (max-width: 1200px) {
+    /* Navbar */
+    nav {
+        padding: 0 20px;
+    }
+    
+    .navigator {
+        padding-left: 20px;
+        gap: 15px;
+    }
+    
+    .navigator a {
+        font-size: 16px;
+    }
+    
+    .profile {
+        gap: 20px;
+    }
+    
+    /* Ana Container */
+    .container {
+        height: 500px;
+        margin: 10px 15px 0 15px;
+        padding: 25px;
+    }
+    
+    .container h2 {
+        font-size: 32px;
+        margin-top: 30px;
+    }
+    
+    .content {
+        max-width: 700px;
+    }
+    
+    /* Box Container */
+    .box-container {
+        gap: 40px;
+    }
+    
+    .box {
+        width: 220px;
+        padding: 20px 80px 80px 15px;
+    }
+    
+    .prison-break,
+    .snowpiercer,
+    .companion,
+    .underground,
+    .rednotice,
+    .lacasadepapel,
+    .birdbox,
+    .fractured,
+    .extraction,
+    .breakingbad {
+        width: 220px;
+        background-position: center;
+    }
+}
+
+/*TABLET (768px - 1024px)*/
+@media screen and (max-width: 1024px) {
+    /* Navbar */
+    nav {
+        padding: 0 15px;
+        height: auto;
+        min-height: 80px;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+    
+    .logo h1 {
+        font-size: 28px;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .navigator {
+        order: 2;
+        padding-left: 0;
+        gap: 12px;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .navigator a {
+        font-size: 14px;
+    }
+    
+    .profile {
+        order: 3;
+        padding-right: 0;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+    }
+    
+    /* Ana Container */
+    .container {
+        height: 450px;
+        margin: 10px 15px 0 15px;
+        padding: 20px;
+        text-align: center;
+        align-items: center;
+        background-position: center !important;
+    }
+    
+    .container h2 {
+        font-size: 28px;
+        text-align: center;
+        width: 100%;
+        margin-top: 20px;
+    }
+    
+    .info {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .content {
+        text-align: center;
+        max-width: 100%;
+        padding: 0 10px;
+    }
+    
+    .cast {
+        text-align: center;
+        align-items: center;
+    }
+    
+    button {
+        width: 140px;
+        height: 50px;
+        font-size: 15px;
+    }
+    
+    /* Category */
+    .category {
+        margin: 25px 15px 15px 15px;
+        padding: 15px 10px 15px;
+    }
+    
+    .header {
+        margin: 10px 15px 0 15px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .header p {
+        font-size: 22px;
+    }
+    
+    .box-container {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    
+    .box {
+        width: 200px;
+        padding: 15px 60px 70px 15px;
+        margin-top: 20px;
+    }
+    
+    .prison-break,
+    .snowpiercer,
+    .companion,
+    .underground,
+    .rednotice,
+    .lacasadepapel,
+    .birdbox,
+    .fractured,
+    .extraction,
+    .breakingbad {
+        width: 200px;
+        background-position: center !important;
+    }
+    
+    .box h2 {
+        font-size: 18px;
+    }
+    
+    .category-button {
+        width: 120px;
+        height: 35px;
+        font-size: 13px;
+        margin-top: 40px;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 20px 25px 0 25px;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    
+    .copyright,
+    .links,
+    .social-media,
+    .apps {
+        flex: 1 1 50%;
+        min-width: 250px;
+        margin-bottom: 25px;
+        padding-left: 0;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .links {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .links a {
+        padding: 0;
+    }
+    
+    .copyright-content p {
+        margin-top: 20px;
+        padding: 0;
+    }
+    
+    .social-media i {
+        margin-top: 20px;
+        padding: 0 10px;
+    }
+    
+    .apps-logo img {
+        width: 120px;
+        height: 75px;
+    }
+}
+
+/*KÜÇÜK TABLET VE BÜYÜK TELEFONLAR (600px - 768px)*/
+@media screen and (max-width: 768px) {
+    /* Navbar */
+    nav {
+        padding: 10px;
+        flex-direction: column;
+        gap: 10px;
+        height: auto;
+    }
+    
+    .logo h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+    
+    .navigator {
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+    
+    .navigator a {
+        font-size: 13px;
+        padding: 5px 8px;
+    }
+    
+    .profile {
+        gap: 20px;
+    }
+    
+    .profile a,
+    .fa-magnifying-glass,
+    .fa-bell,
+    .fa-user {
+        font-size: 16px;
+    }
+    
+    .search-box {
+        width: 180px;
+    }
+    
+    .search-box input {
+        font-size: 11px;
+    }
+    
+    /* Ana Container */
+    .container {
+        height: 400px;
+        margin: 10px 10px 0 10px;
+        padding: 15px;
+    }
+    
+    .container h2 {
+        font-size: 24px;
+        margin-top: 10px;
+    }
+    
+    .info {
+        gap: 12px;
+    }
+    
+    .star,
+    .age,
+    .time {
+        font-size: 13px;
+    }
+    
+    .content {
+        font-size: 15px;
+        line-height: 1.4;
+    }
+    
+    .cast p {
+        font-size: 13px;
+    }
+    
+    button {
+        width: 130px;
+        height: 45px;
+        font-size: 14px;
+    }
+    
+    /* Category */
+    .category {
+        margin: 20px 10px 10px 10px;
+        padding: 10px 5px;
+    }
+    
+    .header {
+        margin: 10px 10px 0 10px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .header p {
+        font-size: 20px;
+    }
+    
+    .header a {
+        align-self: flex-end;
+        font-size: 13px;
+    }
+    
+    .box-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 20px;
+        justify-items: center;
+    }
+    
+    .box {
+        width: 100%;
+        max-width: 180px;
+        padding: 15px;
+        margin-top: 0;
+    }
+    
+    .prison-break,
+    .snowpiercer,
+    .companion,
+    .underground,
+    .rednotice,
+    .lacasadepapel,
+    .birdbox,
+    .fractured,
+    .extraction,
+    .breakingbad {
+        width: 100%;
+        max-width: 180px;
+        background-position: center !important;
+    }
+    
+    .box h2 {
+        font-size: 16px;
+        text-align: center;
+    }
+    
+    .category-info {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .category-button {
+        width: 110px;
+        height: 32px;
+        font-size: 12px;
+        margin-top: 30px;
+        align-self: center;
+    }
+    
+    /* Footer */
+    footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 15px 0 15px;
+        margin-top: 30px;
+    }
+    
+    .copyright,
+    .links,
+    .social-media,
+    .apps {
+        width: 100%;
+        max-width: 400px;
+        margin-bottom: 20px;
+    }
+    
+    .links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .social-media i {
+        margin-top: 10px;
+        font-size: 18px;
+    }
+    
+    .apps-logo {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .apps-logo img {
+        width: 110px;
+        height: 70px;
+    }
+}
+
+/*TELEFONLAR(480px - 600px)*/
+@media screen and (max-width: 600px) {
+    /* Navbar */
+    .logo h1 {
+        font-size: 22px;
+    }
+    
+    .navigator a {
+        font-size: 12px;
+        padding: 4px 6px;
+    }
+    
+    .profile {
+        gap: 15px;
+    }
+    
+    .search-box {
+        width: 160px;
+    }
+    
+    /* Ana Container */
+    .container {
+        height: 380px;
+        padding: 12px;
+    }
+    
+    .container h2 {
+        font-size: 22px;
+    }
+    
+    .info {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .content {
+        font-size: 14px;
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+    
+    button {
+        width: 120px;
+        height: 40px;
+        font-size: 13px;
+    }
+    
+    /* Category */
+    .header p {
+        font-size: 18px;
+    }
+    
+    .box-container {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 15px;
+    }
+    
+    .box {
+        max-width: 160px;
+        padding: 12px;
+    }
+    
+    .prison-break,
+    .snowpiercer,
+    .companion,
+    .underground,
+    .rednotice,
+    .lacasadepapel,
+    .birdbox,
+    .fractured,
+    .extraction,
+    .breakingbad {
+        max-width: 160px;
+    }
+    
+    .box h2 {
+        font-size: 15px;
+    }
+    
+    .category-info {
+        font-size: 12px;
+    }
+    
+    .category-button {
+        width: 100px;
+        height: 30px;
+        font-size: 11px;
+        margin-top: 25px;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 12px 10px 0 10px;
+        font-size: 13px;
+    }
+    
+    .links {
+        gap: 15px;
+    }
+    
+    .apps-logo img {
+        width: 100px;
+        height: 65px;
+    }
+}
+
+/*KÜÇÜK TELEFONLAR (480px altı)*/
+@media screen and (max-width: 480px) {
+    /* Navbar */
+    .navigator {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .navigator a {
+        font-size: 11px;
+        padding: 3px 5px;
+    }
+    
+    .profile {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .search-box {
+        order: 1;
+        width: 140px;
+    }
+    
+    /* Ana Container */
+    .container {
+        height: 350px;
+        margin: 5px 5px 0 5px;
+        border-radius: 15px;
+    }
+    
+    .container h2 {
+        font-size: 20px;
+    }
+    
+    .content {
+        font-size: 13px;
+        -webkit-line-clamp: 3;
+    }
+    
+    .cast p {
+        font-size: 12px;
+    }
+    
+    button {
+        width: 110px;
+        height: 38px;
+        font-size: 12px;
+    }
+    
+    /* Category */
+    .category {
+        margin: 15px 5px 10px 5px;
+    }
+    
+    .header {
+        margin: 10px 5px 0 5px;
+    }
+    
+    .header p {
+        font-size: 16px;
+    }
+    
+    .header a {
+        font-size: 12px;
+    }
+    
+    .box-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    .box {
+        max-width: 100%;
+        min-height: 200px;
+    }
+    
+    .prison-break,
+    .snowpiercer,
+    .companion,
+    .underground,
+    .rednotice,
+    .lacasadepapel,
+    .birdbox,
+    .fractured,
+    .extraction,
+    .breakingbad {
+        max-width: 100%;
+        min-height: 200px;
+    }
+    
+    .box h2 {
+        font-size: 14px;
+    }
+    
+    .category-button {
+        width: 90px;
+        height: 28px;
+        font-size: 10px;
+        margin-top: 20px;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 10px 5px 0 5px;
+        font-size: 12px;
+    }
+    
+    .links {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .social-media i {
+        font-size: 16px;
+        padding: 0 8px;
+    }
+    
+    .apps-logo {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .apps-logo img {
+        width: 90px;
+        height: 55px;
+    }
+}
+
+/*YATAY MOD (LANDSCAPE)*/
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    nav {
+        height: 60px;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        padding: 0 15px;
+    }
+    
+    .logo h1 {
+        margin-bottom: 0;
+        font-size: 20px;
+        width: auto;
+    }
+    
+    .navigator {
+        order: 2;
+        margin-bottom: 0;
+        width: auto;
+        gap: 8px;
+    }
+    
+    .profile {
+        order: 3;
+        width: auto;
+        gap: 15px;
+    }
+    
+    .container {
+        height: 300px;
+        padding: 15px;
+    }
+    
+    .container h2 {
+        font-size: 22px;
+        margin-top: 10px;
+    }
+    
+    .content {
+        font-size: 14px;
+        -webkit-line-clamp: 2;
+    }
+    
+    .box-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/*ARKA PLAN RESİMLERİ DÜZENLEME*/
+.prison-break,
+.snowpiercer,
+.companion,
+.underground,
+.rednotice,
+.lacasadepapel,
+.birdbox,
+.fractured,
+.extraction,
+.breakingbad {
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+/*BUTON VE İÇERİK ORTALAMA*/
+@media screen and (max-width: 768px) {
+    .container,
+    .cast,
+    .info {
+        align-items: center;
+        text-align: center;
+    }
+    
+    .category-info {
+        justify-content: center;
+    }
+}
+
+/*YATAYDA KAYMA SORUNUNA ÇÖZÜM*/
+.container,
+.category,
+footer {
+    max-width: 100vw;
+    box-sizing: border-box;
+}
+
+/*İKONLAR*/
+.fa-magnifying-glass,
+.fa-bell,
+.fa-user,
+.fa-play,
+.fa-star{
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/*METİN KESME VE OKUNABİLİRLİK*/
+@media screen and (max-width: 480px) {
+    .box h2 {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+}

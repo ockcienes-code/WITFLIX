@@ -1,0 +1,557 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body{
+    background-color: black;
+}
+
+/*scrollbar*/
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: black;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF0000;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: white;
+  transition: all 0.3s ease;
+}
+
+/*NAVBAR*/
+
+nav{
+    height: 80px;
+    width: 100%;
+    background-color:black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.navigator{
+    display: flex;
+    gap: 20px;
+    padding-left: 50px;
+}
+
+.navigator .active{
+    color: #FF0000;
+    border-bottom: 2px solid #FF0000;
+}
+
+.navigator a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.navigator a:hover{
+    color: #FF0000;
+    border-bottom: 2px solid #FF0000;
+}
+
+.profile{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+    padding-right: 15px;
+}
+
+.profile a{
+    text-decoration: none;
+    color: #FF0000;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+}
+
+.fa-magnifying-glass{
+    text-decoration: none;
+    color: #FF0000;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.fa-magnifying-glass:hover{
+    cursor: pointer;
+    color: black;
+}
+
+.fa-bell{
+    text-decoration: none;
+    color: #FF0000;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    background-color: transparent;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    padding: 0 12px;
+    transition: all 0.3s ease;
+}
+
+.fa-bell:hover{
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 8px 12px;
+}
+
+.fa-user{
+    border-radius: 50%;
+    border: 1px solid white;
+    padding: 10px 12px;
+    transition: all 0.3s ease;
+}
+
+.fa-user:hover{
+    background-color: white;
+    cursor: pointer;
+}
+
+.search-box{
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.search-box input{
+    background-color: transparent;
+    color: white;
+}
+
+.search-box input::placeholder{
+    color: white;
+}
+
+.search-box:hover{
+    transform: scale(1.1);
+}
+
+.fa-magnifying-glass:hover{
+    color: white;
+}
+
+.search-box input{
+    border: none;
+    outline: none;
+    font-size: 12px;
+    font-family: "Inter", sans-serif;
+    transition: all 0.3s ease;
+}
+
+.logo h1{
+    font-size: 35px;
+    font-family: "Inter ExtraBold", sans-serif;
+    font-weight: 800;
+    color: #FF0000;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logo h1:hover{
+    transform: scale(1.1);
+}
+
+/*main section*/
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: start;
+    padding: 30px;
+    gap: 20px;
+    background-image: url('https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQWk-u5af8_RU4ZF_gBEy9XbJzfWMa4LYCEP4vtt8AZiACkaLdvcvI580-OwfrTmC2p6Mmmp7__3HUZSjtsHQXL__fu65GrQxgXhw5IoyEISlbto_ZreMRAYxofVvIVUt2HNGCE8phrrcgj8ThcfkcO58.jpg?r=932https://iagq.tmgrup.com.tr/img/spotlight/25-02/14/cassandra.jpg?0.8523969786951757');
+    background-size: cover;
+    background-position: left;
+    margin: 10px 20px 0px 20px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    height: 580px;
+}
+
+.container:hover{
+    transform: scale(1.01);
+}
+
+.container h2{
+    margin-top: 40px;
+    font-size: 40px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    color: white;
+}
+
+.info{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    justify-content: flex-start;
+    color: white;
+}
+
+.star{
+    display: flex;
+    text-align: center;
+    gap: 5px;
+    font-family: "Inter", sans-serif;
+    padding: 2px 5px;
+}
+
+.stars i{
+    color: #FF0000;
+    font-size: 10px;
+}
+
+.age{
+    border: 1px solid white;
+    border-radius: 4px;
+    padding: 2px 5px;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+}
+
+.time{
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    padding: 2px 5px;
+    color: white;
+}
+
+.content{
+    max-width: 800px;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    line-height: 1.5;
+    color: white;
+}
+
+.cast{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: white;
+}
+
+.cast p{
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+}
+
+.cast strong{
+    color: #FF0000;
+}
+
+button{
+    width: 150px;
+    height: 60px;
+    background-color: #FF0000;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background-color: black;
+    color: #FF0000;
+}
+
+/*category section*/
+
+.category{
+    display: flex;
+    flex-direction: column;
+    margin: 30px 20px 15px 20px;
+    padding: 20px 15px 20px;
+
+}
+
+.header{
+    margin: 10px 20px 0px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.header p{
+    font-size: 24px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    color: white;
+}
+
+.header a{
+    text-decoration: none;
+    color: #FF0000;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.header a:hover{
+    color: white;
+}
+
+.box-container{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    gap: 50px;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #FF0000;
+    border-radius: 5px;
+    margin-top: 30px;
+    padding: 20px 100px 100px 15px; 
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.box:hover{
+    border: 1px solid white;
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+
+.prison-break{
+    background-image: url('https://occ-0-8407-90.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeiKQywb4b_nFmHS06mZWnMCjDFygK3cVU7nv5QdAeKaHjSF-N2lnHOpXKcFOmbiKmLOHUQFkLr_Es2IO6JyiwcipbXzxYShnqVQ.jpg?r=a512');
+    background-size: cover;
+    background-position: -200px;
+    width: 250px;
+}
+
+.snowpiercer{
+    background-image: url('https://assets-prd.ignimgs.com/2024/07/16/snowpiercer-blogroll-1721153266037.jpg');
+    background-size: cover;
+    background-position: -200px;
+    width: 250px;
+}
+
+.companion{
+    background-image: url('https://m.media-amazon.com/images/S/pv-target-images/ff6b72dfa41d6905b88bc961cacf725e84c661b178873e3bc1d94d9679dd8f86._SX1080_FMjpg_.jpg');
+    background-size: cover;
+    background-position: -200px;
+    width: 250px;
+}
+
+.underground{
+    background-image: url('https://occ-0-8407-92.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVZ21yEWfoob9ndT_S7ve-9J2krnG9MmfHBp7HabJvakAjuCyLcC4WVbGFYlBevq5EdxL_newcsoMQOa_jaO4GQtUFJbGa1VcMO0.jpg?r=6fd');
+    background-size: cover;
+    background-position: -200px;
+    width: 250px;
+}
+
+.rednotice{
+    background-image: url('https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQu9mse0lSb9MtIXnowfBtmd6q_g_5bdhpYWNxFjVNF76JyhXUZudM5h7rZG3eIP_m9acUlTRss79HUoxXlTxtYf_6JfKJE6g9if.jpg?r=590');
+    background-size: cover;
+    background-position: -200px;
+    width: 250px;
+}
+
+.lacasadepapel{
+    background-image: url('https://ares.shiftdelete.net/2021/07/lcdp.jpg');
+    background-size: cover;
+    background-position: -260px;
+    width: 250px;
+}
+
+.birdbox{
+    background-image: url('https://sineturkiye.com/wp-content/uploads/2019/01/bird-box-3.jpg');
+    background-size: cover;
+    background-position: -50px;
+    width: 250px;
+}
+
+.fractured{
+    background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqLAeK1WFjhcGKDwZ-UD7bDEj-z7poxpZSIPfSYGfqTcLR4HHrfcSGhhmmIG6HUrPFavEILgX5ebeyFUOacbuiNwKHWOf_-trKC0aImObD9pTGLvMeeaMJuZK1Em0pmmHfGBN85N4U49A8/s1080/0646503.jpg-r_1280_720-f_jpg-q_x-xxyxx-1.jpg');
+    background-size: cover;
+    background-position: -100px -50px;
+    width: 250px;
+}
+
+.extraction{
+    background-image: url('https://cdn.kayiprihtim.com/wp-content/uploads/2023/05/Extraction-2-resmi-fragman.jpg');
+    background-size: cover;
+    background-position: -120px;
+    width: 250px;
+}
+
+.breakingbad{
+    background-image: url('https://yesilgazete.org/wp-content/uploads/2014/08/Breaking-Bad-Heisenberg.jpg');
+    background-size: cover;
+    background-position: -100px;
+    width: 250px;
+}
+
+.box h2{
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.category-info{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    font-family: "Inter", sans-serif;
+    color: white;
+}
+
+.category-age{
+    border: 2px solid white;
+    border-radius: 4px;
+    padding: 2px 5px;
+    font-size: 14px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,1.0);
+}
+
+.category-time{
+    font-size: 14px;
+    font-weight: bold;
+    padding: 2px 5px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.category-button{
+    width: 130px;
+    height: 40px;
+    margin-top: 50px;
+    background-color: #FF0000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+/*footer*/
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    color: black;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    margin-top: 50px;
+    padding: 20px 30px 0px 30px;
+    background-color: black;
+    border-top: 1px solid white;
+}
+
+.copyright{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.links{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.links a{
+    text-decoration: none;
+    color: white;
+    padding: 0px 0px 0px 20px;
+    transition: all 0.3s ease;
+}
+
+.links a:hover{
+    color: #FF0000;
+    border-radius: 12px;
+}
+
+.copyright-content p{
+    margin-top: 45px;
+    padding: 5px 10px 0px 20px;
+    color: white;
+}
+
+.social-media{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    color: white;
+}
+
+.social-media p{
+    padding: 0px 0px 0px 20px;
+}
+
+.social-media i{
+    color: white;
+    font-size: 20px;
+    padding: 5px 10px 0px 20px;
+    transition: all 0.3s ease;
+    margin-top: 40px;
+}
+
+.social-media i:hover{
+    color: #FF0000;
+    cursor: pointer;
+}
+
+.apps{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    color: white;
+}
+
+.apps p{
+    padding: 0px 0px 0px 20px;
+}
+
+.apps-logo img{
+    width: 150px;
+    height: 100px;
+    transition: all 0.3s ease;
+}
+
+
+.apps-logo img:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
